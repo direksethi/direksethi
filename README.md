@@ -19,7 +19,7 @@ Software engineer in Bangkok. I have been shipping production code since before 
 | --- | --- |
 | [evalbench](https://github.com/direksethi/evalbench) | File-based benchmark harness for LLM pipelines: cached runs, pluggable scorers, an LLM judge, bootstrap confidence intervals, a holdout split. |
 | [mcp-token-relay](https://github.com/direksethi/mcp-token-relay) | One OAuth sign-in to a remote MCP server, shared by Claude Code, Codex and other agent CLIs. |
-| [skills](https://github.com/direksethi/skills) | Agent skills I use daily: interface copy, documentation, video finishing, session handoff, Slack reply drafting. |
+| [skills](https://github.com/direksethi/skills) | Agent skills I use daily: SEO and GEO for search and AI assistants, interface copy, documentation, video finishing, session handoff, Slack reply drafting. |
 | [engineering-field-notes](https://github.com/direksethi/engineering-field-notes) | Postmortems and notes from running AI-heavy products: Postgres pooling, Next.js, Vercel, auth, model spend, agent operations. |
 
 ### Apps and tools
